@@ -6,6 +6,7 @@
 
 ### Servicos Configurados
 
+![](https://github.com/alissone/windows-server/blob/main/icons/users-group.svg)
 #### IIS (web) & FTP
 
 #### Compartilhamento de Arquivos
