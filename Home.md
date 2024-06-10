@@ -6,7 +6,7 @@
 
 
 
-### IIS (web) & FTP
+### [IIS (web) & FTP](https://github.com/alissone/windows-server/wiki/IIS-(web)-&-FTP)
 
 ![](https://github.com/alissone/windows-server/blob/main/icons/users-group.svg)
 
@@ -26,7 +26,7 @@ O FTP pode ser usado para publicar sites, compartilhar arquivos com usuários ou
 
 <br><br>
 
-### Compartilhamento de Arquivos
+### [Compartilhamento de Arquivos](https://github.com/alissone/windows-server/wiki/Compartilhamento-de-Arquivos)
 
 ![](https://github.com/alissone/windows-server/blob/main/icons/folder.svg)
 
@@ -34,7 +34,7 @@ O compartilhamento de arquivos no Windows Server 2016 é uma funcionalidade pode
 
 <br><br>
 
-### Impressoras
+### [Impressoras](https://github.com/alissone/windows-server/wiki/Impressoras)
 
 ![](https://github.com/alissone/windows-server/blob/main/icons/printer.svg)
 
@@ -42,7 +42,7 @@ A integração de impressoras no Windows Server 2016 fornece uma solução robus
 
 <br><br>
 
-### DHCP
+### [DHCP](https://github.com/alissone/windows-server/wiki/DHCP)
 
 ![](https://github.com/alissone/windows-server/blob/main/icons/dhcp.svg)
 
@@ -50,7 +50,7 @@ O DHCP (Dynamic Host Configuration Protocol) é um serviço de rede fornecido pe
 
 <br><br>
 
-### Active Directory (AD DC) & Acesso do Cliente
+### [Active Directory (AD DC) & Acesso do Cliente](https://github.com/alissone/windows-server/wiki/Active-Directory-(AD-DC)-&-Acesso-do-Cliente)
 
 
 ![](https://github.com/alissone/windows-server/blob/main/icons/user-settings.svg)
