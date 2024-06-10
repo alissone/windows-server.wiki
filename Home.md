@@ -16,6 +16,7 @@ O IIS (Internet Information Services) é um servidor web desenvolvido pela
 Ele é usado para hospedar e gerenciar sites, serviços web e aplicativos baseados na web. 
 Ele permite que os administradores configurem e gerenciem sites e aplicativos, gerenciem a segurança e monitorem o desempenho.
 
+<br>
 
 ![](https://github.com/alissone/windows-server/blob/main/icons/file-copy.svg)
 
@@ -33,7 +34,7 @@ O compartilhamento de arquivos no Windows Server 2016 é uma funcionalidade pode
 
 <br><br>
 
-#### Impressoras
+### Impressoras
 
 ![](https://github.com/alissone/windows-server/blob/main/icons/printer.svg)
 
@@ -41,7 +42,7 @@ A integração de impressoras no Windows Server 2016 fornece uma solução robus
 
 <br><br>
 
-#### DHCP
+### DHCP
 
 ![](https://github.com/alissone/windows-server/blob/main/icons/dhcp.svg)
 
@@ -49,9 +50,33 @@ O DHCP (Dynamic Host Configuration Protocol) é um serviço de rede fornecido pe
 
 <br><br>
 
-#### Active Directory (AD DC) & Acesso do Cliente
+### Active Directory (AD DC) & Acesso do Cliente
 
 
 ![](https://github.com/alissone/windows-server/blob/main/icons/user-settings.svg)
+
+O Active Directory Domain Services (AD DS) é um componente fundamental do Windows Server 2016 que fornece serviços de gerenciamento de identidade e diretório para redes corporativas. O AD DS permite que os administradores atribuam permissões e direitos de acesso com base em funções. Os administradores podem criar funções personalizadas com conjuntos específicos de permissões e atribuí-las a usuários ou grupos, garantindo que tenham apenas os privilégios necessários para realizar suas tarefas.
+
+<br>
+
+![](https://github.com/alissone/windows-server/blob/main/icons/profile-card.svg)
+
+O recurso Acesso ao Cliente no Windows Server 2016 fornece uma gama de funcionalidades projetadas para melhorar a experiência do usuário final e facilitar o acesso seguro aos recursos da rede, como por exemplo:
+
+Serviços de Área de Trabalho Remota (RDS)
+
+Gateway de Área de Trabalho Remota
+
+DirectAccess
+
+VPN Always On
+
+Web Application Proxy
+
+Integração do Azure Active Directory
+
+Suporte a dispositivos móveis
+
+Experiência de usuário aprimorada
 
 </div>
