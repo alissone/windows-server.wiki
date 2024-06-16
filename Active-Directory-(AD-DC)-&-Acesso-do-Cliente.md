@@ -88,4 +88,11 @@ Aguarde enquanto o assistente configura o controlador de domínio. Quando conclu
 
 Após o reinício, faça login no servidor com as credenciais de administrador de domínio.
 
+<img src="https://github.com/alissone/windows-server/assets/6274136/92cec23a-e28f-4762-b5f0-f664ce6d8f97" width="500">
+
+
 Verifique se o AD DS está configurado corretamente acessando o Centro Administrativo do Active Directory e garantindo que o domínio e os usuários sejam exibidos corretamente.
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/484ab9ef-7ecf-44ea-80de-951621cf3312" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/593dc891-84ff-4d95-9b02-6c1bb3c9e2e3" width="500">
+
