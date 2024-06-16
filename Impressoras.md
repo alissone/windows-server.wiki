@@ -2,7 +2,7 @@
 
 A integração de impressoras no Windows Server 2016 fornece uma solução robusta e gerenciável para o gerenciamento de impressoras em rede em um ambiente. O servidor oferece uma interface de gerenciamento centralizada para todas as impressoras de rede. Os administradores podem adicionar, remover, configurar e monitorar impressoras.
 
-## Adicionando uma impressora
+## Instalando o Print Management
 
 <details>
   <summary>Clique para expandir</summary>
@@ -42,8 +42,17 @@ Sera possivel visualizar as impressoras disponiveis na tela a seguir
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/8069d05a-a598-48b3-882c-14ef67c46537" alt="VirtualBox_Windows Server 2016_16_06_2024_20_24_25" width="500">
 
+</details>
 
+## Adicionando uma impressora
+
+<details>
+  <summary>Clique para expandir</summary>
 Em "Print Servers" > "Printers", clique com o botao direito e selecione "Add Printer..."
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/56df2052-4f6e-4b8e-89af-bc1593fae9c6" alt="VirtualBox_Windows Server 2016_16_06_2024_20_33_52" width="500">
 
+
+
+
+</details>
