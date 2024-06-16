@@ -36,3 +36,22 @@ E depois em "Install"
 
 
 </details>
+
+## Acessando pastas compartilhadas
+
+<details>
+  <summary>Clique para expandir</summary>
+
+Abra o "File Server Resource Manager" dentro do menu "Tools"
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/0f641e16-50d9-47a9-8447-3e5d2dcddc91" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/3cd46f32-f198-4031-b2ca-0b86f6fb0dae" width="500">
+
+Dentro deste painel, pode-se definir propriedades como cotas de utilizacao, filtragem de tipos de arquivo permitidos e relatorios de uso
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/d16bca16-dba3-4717-a914-7b9bec72f354" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/a2fb25d9-3bff-412b-b76f-b5ee2717ff4b" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/b664a2bf-5d60-4d1e-9ee6-0c71d8915643" width="500">
+
+
+</details>
