@@ -16,6 +16,10 @@ Selecione "Role-based or feature-based installation" e clique em "Next"
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/46761073-e5d6-48e6-b127-f6da5f779042" width="500">
 
+Escolha "SMB Share - Advanced"
+
+![VirtualBox_Windows Server 2016_16_06_2024_17_04_01](https://github.com/alissone/windows-server/assets/6274136/2dba5ebb-421c-406b-b4de-c43ee76cc091)
+
 Selecione nosso server
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/fac8b9f8-de4a-460d-9ad4-dd8d880b1b09" width="500">
@@ -63,6 +67,28 @@ Dentro deste painel, pode-se definir propriedades como cotas de utilizacao, filt
 
 Dentro de "File and Storage Services", entre na guia "Shares". Depois, clique com o botao direito e selecione "New Share"
 
-![VirtualBox_Windows Server 2016_16_06_2024_14_29_19](https://github.com/alissone/windows-server/assets/6274136/42061923-f275-49ad-a2cc-6bf354139f0a)
-![VirtualBox_Windows Server 2016_16_06_2024_15_10_17](https://github.com/alissone/windows-server/assets/6274136/ff8f01b0-d3e9-4407-9a8c-8b595af3c713)
+<img src="https://github.com/alissone/windows-server/assets/6274136/42061923-f275-49ad-a2cc-6bf354139f0a" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/ff8f01b0-d3e9-4407-9a8c-8b595af3c713" width="500">
 
+Escolha a pasta desejada, no servidor iremos utilizar a pasta `C:/COMPARTILHAMENTO`
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/196cfca7-be9c-4d1c-9f89-49140b85b691" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/6a1c116e-d115-43e7-a18a-f6f1fa3f0b0a" width="500">
+
+Clique em "Next" e habilite "Encrypt data access"
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/01e7d44b-9108-4221-9f5b-d8b1d3de12cb" width="500">
+
+Clique em "Customize Permissions" e depois em "Disable inheritance"
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/3c2d7d5c-1e8c-450f-8fa3-27146d99bc2a" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/3eb6a9ef-f3fb-40eb-a1ba-1d5d054a1735" width="500">
+
+Confirme no botao "Remove all inherited permissions from this object.
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/28da725e-4636-41ce-8317-827e1ba2f44a" width="500">
+
+Clique em "Select a principal"
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/a6d3c6eb-65af-4b18-857c-861aa3ac23c2" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/9f9e6f43-e88a-49e3-9042-118f2bfa1f2a" width="500">
