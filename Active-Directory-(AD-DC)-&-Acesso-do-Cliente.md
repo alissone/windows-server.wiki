@@ -142,18 +142,27 @@ Apos criar as Organizational Units, crie usuarios clicando com o botao direito n
 
 Preencha os dados de cada usuario conforme desejado, incluindo Nome, Login e Senha.
 
-Criamos o usuario Joao Maria, no setor RECEPCAO:
 
+<details>
+  <summary>Criamos o usuario Joao Maria, no setor RECEPCAO:</summary>
+  
 <img src="https://github.com/alissone/windows-server/assets/6274136/10039659-77b6-4cf5-8824-29e0789287b5" width="500">
 <img src="https://github.com/alissone/windows-server/assets/6274136/1e32bba8-d732-428a-b4c0-5670ae65d027" width="500">
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/9090202e-51a6-4480-87d5-81febdf27126" width="500">
 <img src="https://github.com/alissone/windows-server/assets/6274136/f0564127-c5b7-497e-8899-13fad10f61c8" width="500">
 
-E o usuario Alisson Damasceno, no setor TI:
+</details>
+
+<details>
+  <summary>E o usuario Alisson Damasceno, no setor TI:</summary>
+  
+
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/4cfbfa46-e3a5-4956-b4f7-53b12cdaf284" width="500">
 <img src="https://github.com/alissone/windows-server/assets/6274136/ddeb1af1-3256-4828-9e80-3c0405632236" width="500">
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/76182396-3156-4242-a277-32ba78179386" width="500">
 <img src="https://github.com/alissone/windows-server/assets/6274136/158a58de-7e1b-4342-9a98-0c6dde22f958" width="500">
+
+</details>
