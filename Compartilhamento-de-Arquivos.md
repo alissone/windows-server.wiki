@@ -92,3 +92,28 @@ Clique em "Select a principal"
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/a6d3c6eb-65af-4b18-857c-861aa3ac23c2" width="500">
 <img src="https://github.com/alissone/windows-server/assets/6274136/9f9e6f43-e88a-49e3-9042-118f2bfa1f2a" width="500">
+
+Clique em "Advanced..." e depois em "Find Now" para listar todas as permissoes
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/097e8ab8-7cac-417f-b88d-f4c69776346b" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/4ad70cae-089f-4b3a-88eb-531014492904" width="500">
+
+Selecione "Administrators" e confirme
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/1ce7e5ff-1225-4e82-9905-45f6b38f219e" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/960e3520-0e1c-47ab-9371-8a2ffa06de75" width="500">
+
+Selecione "Full Control" e confirme. Repita o mesmo processo para o grupo "Users"
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/e538adb1-bf24-4241-9e76-f889ff7c0b5c" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/4d147179-6802-4b2a-b40e-22c94aa02caa" width="500">
+
+Clique em "Next" e aplique cotas se desejar
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/6a7635c9-00e6-4b4d-a035-1c3c054c7918" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/5e75d9e1-6940-4b63-bcbf-a902f30ea3df" width="500">
+
+Conclua o fluxo e repita o mesmo processo para o grupo de TI (removendo a permissao de usuarios)
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/703d4d53-2387-4c0d-a396-367906d1efd4" width="500">
+
