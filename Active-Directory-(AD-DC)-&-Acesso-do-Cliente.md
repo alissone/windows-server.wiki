@@ -182,3 +182,7 @@ Pode expandir a arvore na esquerda ate o setor desejado, clicar com o botao dire
 <img src="https://github.com/alissone/windows-server/assets/6274136/8f9fb337-a97a-49ba-ad4e-c6461dbf940e" width="500">
 <img src="https://github.com/alissone/windows-server/assets/6274136/a8205dc2-e797-4c28-9332-d43bf0ba3242" width="500">
 
+Agora sera possivel editar qualquer propriedade desse grupo clicando com o botao direito > "Edit..."
+<img src="https://github.com/alissone/windows-server/assets/6274136/88a8b60e-43ec-4926-b37f-6b992b8130b2" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/43157df8-818a-4988-9f76-63c87739dbcb" width="500">
+
