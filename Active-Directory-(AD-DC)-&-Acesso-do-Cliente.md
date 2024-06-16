@@ -1,3 +1,8 @@
+O Active Directory Domain Services (AD DS) é um serviço de diretório que armazena informações sobre objetos de rede, como usuários, grupos e computadores, e permite a gestão centralizada da segurança e das permissões.
+
+
+O Acesso do Cliente sao configurações e políticas que determinam como os dispositivos e usuários acessam os recursos da rede, incluindo conexões de rede, nomes de domínio e resolução de nomes.
+
 ## Adicionando AD DC ao servidor
 
 No Server Manager, clique em "Add roles and features".
@@ -183,6 +188,29 @@ Pode expandir a arvore na esquerda ate o setor desejado, clicar com o botao dire
 <img src="https://github.com/alissone/windows-server/assets/6274136/a8205dc2-e797-4c28-9332-d43bf0ba3242" width="500">
 
 Agora sera possivel editar qualquer propriedade desse grupo clicando com o botao direito > "Edit..."
+
 <img src="https://github.com/alissone/windows-server/assets/6274136/88a8b60e-43ec-4926-b37f-6b992b8130b2" width="500">
 <img src="https://github.com/alissone/windows-server/assets/6274136/43157df8-818a-4988-9f76-63c87739dbcb" width="500">
 
+## O que posso fazer agora?
+Atraves do Group Policy Management Editor, se torna possivel definir uma vasta gama de customizacoes para os perfis de usuários , por usuários ou por grupos, como por exemplo:
+
+* **Atribuir permissões a recursos**: Você pode controlar o acesso dos usuários a pastas, arquivos e outros recursos de rede. Você pode conceder ou negar permissões, como leitura, gravação, modificação ou exclusão, a usuários ou grupos específicos.
+
+* **Configurar perfis de usuário**: Você pode gerenciar os perfis de usuário, incluindo perfis móveis e obrigatórios. Você pode especificar locais de pasta base, redirecionar pastas (como Documentos ou Área de Trabalho) para um compartilhamento de rede e gerenciar configurações de roaming para perfis de usuário.
+
+* **Restringir acesso a aplicativos**: Você pode controlar quais aplicativos os usuários podem executar. Você pode permitir ou negar acesso a aplicativos específicos, bem como configurar regras de controle de aplicativos para bloquear ou permitir aplicativos com base em critérios definidos.
+
+* **Configurar scripts de logon e logoff**: Você pode atribuir scripts para serem executados automaticamente quando um usuário fizer logon ou logoff. Esses scripts podem ser usados para configurar o ambiente do usuário, mapear unidades de rede ou executar outras tarefas automatizadas.
+
+* **Definir políticas de senha**: Você pode definir requisitos de complexidade de senha, duração, histórico e comprimento, bem como configurar configurações de bloqueio de conta e redefinição de senha. Essas políticas ajudam a garantir a segurança das senhas dos usuários.
+
+* **Restringir configurações do sistema**: Você pode controlar as configurações do sistema, como configurações de desktop, temas, proteção de tela, opções de energia ou até mesmo desabilitar o acesso a determinadas partes do sistema, como o Painel de Controle ou as Configurações.
+
+* **Configurar políticas de auditoria**: Você pode definir políticas de auditoria para monitorar atividades de usuário, como logons bem-sucedidos ou malsucedidos, acesso a objetos ou alterações de política. Isso ajuda a manter um registro de atividades confidenciais ou suspeitas.
+
+*** Gerenciar instalações de software**: Você pode usar políticas de grupo para implantar e gerenciar instalações de software em computadores de usuário. Você pode especificar aplicativos que devem ser instalados automaticamente ou disponibilizados para instalação sob demanda.
+
+* **Configurar restrições de dispositivo**: Você pode controlar o uso de dispositivos externos, como unidades USB, impressoras ou dispositivos Bluetooth. Você pode permitir ou negar o acesso a esses dispositivos ou até mesmo restringir o uso com base no tipo de dispositivo ou ID exclusiva.
+
+* **Personalizar o menu Iniciar e a barra de tarefas**: Você pode personalizar a aparência e o comportamento do menu Iniciar e da barra de tarefas para os usuários, incluindo quais atalhos são exibidos, quais programas são fixados e como os itens são organizados.
