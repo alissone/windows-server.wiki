@@ -96,3 +96,11 @@ Verifique se o AD DS está configurado corretamente acessando o Centro Administr
 <img src="https://github.com/alissone/windows-server/assets/6274136/484ab9ef-7ecf-44ea-80de-951621cf3312" width="500">
 <img src="https://github.com/alissone/windows-server/assets/6274136/593dc891-84ff-4d95-9b02-6c1bb3c9e2e3" width="500">
 
+Vamos verificar a lista de computadores disponiveis no AD DS
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/e397acdb-2029-4640-b7cc-436404dded18" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/f25e81fd-4cc0-459f-95ac-04ac5ea66e2c" width="500">
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/d769b2cb-0138-4360-9892-be7b572454c8" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/434e6c6a-5cac-4e95-aa4d-0bbf0cd53623" width="500">
+
