@@ -1,10 +1,11 @@
-### Active Directory
+###       ![](https://github.com/alissone/windows-server/blob/main/icons/user-settings.svg) Active Directory 
+
 
 AD DC (Active Directory Domain Controller): Um controlador de domínio é um servidor que executa o papel de armazenar e gerenciar a base de dados do Active Directory para um domínio. É responsável por autenticar e autorizar usuários, gerenciar políticas de grupo e fornecer serviços de diretório centralizados. Cada domínio no Active Directory deve ter pelo menos um controlador de domínio.
 
-AD DS (Active Directory Domain Services): O Active Directory Domain Services é um papel ou serviço que pode ser instalado em um servidor Windows, como o Windows Server 2016. O AD DS inclui os componentes e ferramentas necessários para criar e gerenciar um domínio do Active Directory, incluindo o banco de dados do AD, o serviço de diretório LDAP, o DNS (Domain Name System) e o serviço de replicação.
+AD DS (Active Directory Domain Services): O Active Directory Domain Services é um papel ou serviço que pode ser instalado em um servidor Windows. O AD DS inclui os componentes e ferramentas necessários para criar e gerenciar um domínio do Active Directory, incluindo o banco de dados do AD, o serviço de diretório LDAP, o DNS (Domain Name System) e o serviço de replicação.
 
-### Acesso do Cliente
+###       ![](https://github.com/alissone/windows-server/blob/main/icons/user-settings.svg) Acesso do Cliente 
 
 Acesso do Cliente: sao configurações e políticas que determinam como os dispositivos e usuários acessam os recursos da rede, incluindo conexões de rede, nomes de domínio e resolução de nomes.
 
