@@ -124,3 +124,36 @@ Insira o nome de dominio desejado e clique em "Add Host"
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/692763ab-7aaa-4a9b-8e2c-28777c914224" width="500"> <img src="https://github.com/alissone/windows-server/assets/6274136/ed2827a3-e036-402e-a2b2-8e7847d10be5" width="500">
 
+## Criando usuarios
+
+No Server Managar, va em "Tools" > "Active Directory Users and Computers"
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/56dbe504-5baa-4b48-b487-69a19e836049" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/51c53dbf-a3b3-4008-a1b2-45cf7a51912c" width="500">
+
+Clique com o botao direito no seu AD e selecione "New" > "Organizational Unit". Preencha os dados de cada setor conforme necessario.
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/19eee8b6-484d-451a-a6aa-80cd16273a0e" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/58029e78-381a-4925-bd6a-7cf245c3207e" width="500">
+
+Apos criar as Organizational Units, crie usuarios clicando com o botao direito no setor, e selecionando "New" > "User"
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/ad46de97-5563-4ac7-b3ac-715178c62d91" width="500">
+
+Preencha os dados de cada usuario conforme desejado, incluindo Nome, Login e Senha.
+
+Criamos o usuario Joao Maria, no setor RECEPCAO:
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/10039659-77b6-4cf5-8824-29e0789287b5" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/1e32bba8-d732-428a-b4c0-5670ae65d027" width="500">
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/9090202e-51a6-4480-87d5-81febdf27126" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/f0564127-c5b7-497e-8899-13fad10f61c8" width="500">
+
+E o usuario Alisson Damasceno, no setor TI:
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/4cfbfa46-e3a5-4956-b4f7-53b12cdaf284" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/ddeb1af1-3256-4828-9e80-3c0405632236" width="500">
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/76182396-3156-4242-a277-32ba78179386" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/158a58de-7e1b-4342-9a98-0c6dde22f958" width="500">
