@@ -41,4 +41,51 @@ Aguarde enquanto os componentes necessários são instalados. Quando a instalaç
 <img src="https://github.com/alissone/windows-server/assets/6274136/3a1bd8cf-b760-4772-9ba7-ec978b95277b" width="500">
 <img src="https://github.com/alissone/windows-server/assets/6274136/721ad60e-4ee1-48b6-995f-59abf825ad9d" width="500">
 
+Clique em "Promote this server to a domain controller" e clique em "Next".
 
+<img src="https://github.com/alissone/windows-server/assets/6274136/555b788c-a6d6-4811-bb97-4ab303a3fe4b" width="500">
+
+
+No assistente de configuração do AD DS, selecione "Add a new forest" e insira um nome de domínio DNS para o seu domínio. Por exemplo, "example.com". Clique em "Next".
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/c3dff556-b418-4ecd-84f5-442285eaca29" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/42ed71b5-0100-4bb3-bee8-0369bfb22198" width="500">
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/db8c5a99-4cb8-4926-95c4-e033d33854ef" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/789450f1-3384-4d8a-97dc-3d014547832d" width="500">
+
+
+Especifique as credenciais de administrador para o novo domínio e forneça uma senha segura. Clique em "Next".
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/0a75b764-5dfb-4b72-9d5b-c7c62c4a3f95" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/9d412677-00fb-4547-b9bf-265d87e77750" width="500">
+
+Clique em "Next".
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/891c22e9-4641-4a7b-854e-ad4b7db1b748" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/e741b380-d65f-4290-a2b7-675fb87b2b59" width="500">
+
+
+Forneça as informações necessárias para o nome de dominio do NetBIOS. Clique em "Next".
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/ee40dba3-81de-47dc-8873-bc2ec810d73c" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/b45235bb-8629-4ae6-b23d-6a4d422d84ef" width="500">
+
+
+Revise as opções de caminho e nome do banco de dados, logs e SYSVOL. Você pode aceitar os padrões ou personalizá-los de acordo com suas necessidades. Clique em "Next".
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/24738570-a6d5-4bf3-a374-015450cf5d57" width="500">
+
+Na página de revisão, verifique se todas as configurações estão corretas. Se tudo estiver bem, clique em "Next" para iniciar a configuração do AD DS.
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/04a798a0-2659-4e00-8eea-9c3395700d66" width="500">
+
+
+Aguarde enquanto o assistente configura o controlador de domínio. Quando concluído, o servidor será reiniciado automaticamente.
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/6b08014a-9e88-4f4f-aa25-2d6cd29f2a64" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/a23539e6-8a87-4cbb-b143-0a245a80d6ba" width="500">
+
+Após o reinício, faça login no servidor com as credenciais de administrador de domínio.
+
+Verifique se o AD DS está configurado corretamente acessando o Centro Administrativo do Active Directory e garantindo que o domínio e os usuários sejam exibidos corretamente.
