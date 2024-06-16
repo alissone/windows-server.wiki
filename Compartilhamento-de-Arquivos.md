@@ -37,7 +37,7 @@ E depois em "Install"
 
 </details>
 
-## Acessando pastas compartilhadas
+## Filtragem
 
 <details>
   <summary>Clique para expandir</summary>
@@ -55,3 +55,14 @@ Dentro deste painel, pode-se definir propriedades como cotas de utilizacao, filt
 
 
 </details>
+
+## Criando shares
+
+<details>
+  <summary>Clique para expandir</summary>
+
+Dentro de "File and Storage Services", entre na guia "Shares". Depois, clique com o botao direito e selecione "New Share"
+
+![VirtualBox_Windows Server 2016_16_06_2024_14_29_19](https://github.com/alissone/windows-server/assets/6274136/42061923-f275-49ad-a2cc-6bf354139f0a)
+![VirtualBox_Windows Server 2016_16_06_2024_15_10_17](https://github.com/alissone/windows-server/assets/6274136/ff8f01b0-d3e9-4407-9a8c-8b595af3c713)
+
