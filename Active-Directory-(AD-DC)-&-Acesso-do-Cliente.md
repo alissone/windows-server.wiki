@@ -116,8 +116,11 @@ Expanda a arvore no painel lateral esquerdo
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/f49ce166-262b-40d0-8bc9-07a2c3785e3e" width="500"> <img src="https://github.com/alissone/windows-server/assets/6274136/96ec2ee6-63e2-4f87-b2de-a6ec791921a6" width="500">
 
-Clique com o botao direito e selecione "New Host (A or AAAA)
+Clique com o botao direito e selecione "New Host (A or AAAA)"
 
-<img src="https://github.com/alissone/windows-server/assets/6274136/a1dfa834-b401-4b6b-b8b2-eb28bddde3e2" width="500">
-<img src="https://github.com/alissone/windows-server/assets/6274136/19a60643-7d13-4a86-9a62-b18137119a2d" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/a1dfa834-b401-4b6b-b8b2-eb28bddde3e2" width="500"> <img src="https://github.com/alissone/windows-server/assets/6274136/19a60643-7d13-4a86-9a62-b18137119a2d" width="500">
+
+Insira o nome de dominio desejado e clique em "Add Host"
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/692763ab-7aaa-4a9b-8e2c-28777c914224" width="500"> <img src="https://github.com/alissone/windows-server/assets/6274136/ed2827a3-e036-402e-a2b2-8e7847d10be5" width="500">
 
