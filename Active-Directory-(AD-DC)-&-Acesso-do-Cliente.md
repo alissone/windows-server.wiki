@@ -1,3 +1,5 @@
+## Adicionando AD DC ao servidor
+
 No Server Manager, clique em "Add roles and features".
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/84827d7c-078d-48f3-9f39-90f088afc5af" width="500">
@@ -40,6 +42,8 @@ Aguarde enquanto os componentes necessários são instalados. Quando a instalaç
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/3a1bd8cf-b760-4772-9ba7-ec978b95277b" width="500">
 <img src="https://github.com/alissone/windows-server/assets/6274136/721ad60e-4ee1-48b6-995f-59abf825ad9d" width="500">
+
+## Configurando Domain Controller
 
 Clique em "Promote this server to a domain controller" e clique em "Next".
 
@@ -98,9 +102,22 @@ Verifique se o AD DS está configurado corretamente acessando o Centro Administr
 
 Vamos verificar a lista de computadores disponiveis no AD DS
 
-<img src="https://github.com/alissone/windows-server/assets/6274136/e397acdb-2029-4640-b7cc-436404dded18" width="500">
-<img src="https://github.com/alissone/windows-server/assets/6274136/f25e81fd-4cc0-459f-95ac-04ac5ea66e2c" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/e397acdb-2029-4640-b7cc-436404dded18" width="500"> <img src="https://github.com/alissone/windows-server/assets/6274136/f25e81fd-4cc0-459f-95ac-04ac5ea66e2c" width="500">
 
-<img src="https://github.com/alissone/windows-server/assets/6274136/d769b2cb-0138-4360-9892-be7b572454c8" width="500">
-<img src="https://github.com/alissone/windows-server/assets/6274136/434e6c6a-5cac-4e95-aa4d-0bbf0cd53623" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/d769b2cb-0138-4360-9892-be7b572454c8" width="500"> <img src="https://github.com/alissone/windows-server/assets/6274136/434e6c6a-5cac-4e95-aa4d-0bbf0cd53623" width="500">
+
+## Configurando DNS
+
+No Server Manager, clique em Tools > DNS
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/de144022-6ca9-4493-b930-5607633a626e" width="500">
+
+Expanda a arvore no painel lateral esquerdo
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/f49ce166-262b-40d0-8bc9-07a2c3785e3e" width="500"> <img src="https://github.com/alissone/windows-server/assets/6274136/96ec2ee6-63e2-4f87-b2de-a6ec791921a6" width="500">
+
+Clique com o botao direito e selecione "New Host (A or AAAA)
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/a1dfa834-b401-4b6b-b8b2-eb28bddde3e2" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/19a60643-7d13-4a86-9a62-b18137119a2d" width="500">
 
