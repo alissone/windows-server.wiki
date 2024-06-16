@@ -1,9 +1,17 @@
-O Active Directory Domain Services (AD DS) é um serviço de diretório que armazena informações sobre objetos de rede, como usuários, grupos e computadores, e permite a gestão centralizada da segurança e das permissões.
+### Active Directory
 
+AD DC (Active Directory Domain Controller): Um controlador de domínio é um servidor que executa o papel de armazenar e gerenciar a base de dados do Active Directory para um domínio. É responsável por autenticar e autorizar usuários, gerenciar políticas de grupo e fornecer serviços de diretório centralizados. Cada domínio no Active Directory deve ter pelo menos um controlador de domínio.
 
-O Acesso do Cliente sao configurações e políticas que determinam como os dispositivos e usuários acessam os recursos da rede, incluindo conexões de rede, nomes de domínio e resolução de nomes.
+AD DS (Active Directory Domain Services): O Active Directory Domain Services é um papel ou serviço que pode ser instalado em um servidor Windows, como o Windows Server 2016. O AD DS inclui os componentes e ferramentas necessários para criar e gerenciar um domínio do Active Directory, incluindo o banco de dados do AD, o serviço de diretório LDAP, o DNS (Domain Name System) e o serviço de replicação.
+
+### Acesso do Cliente
+
+Acesso do Cliente: sao configurações e políticas que determinam como os dispositivos e usuários acessam os recursos da rede, incluindo conexões de rede, nomes de domínio e resolução de nomes.
 
 ## Adicionando AD DC ao servidor
+
+<details>
+  <summary>Clique para expandir</summary>
 
 No Server Manager, clique em "Add roles and features".
 
@@ -48,7 +56,12 @@ Aguarde enquanto os componentes necessários são instalados. Quando a instalaç
 <img src="https://github.com/alissone/windows-server/assets/6274136/3a1bd8cf-b760-4772-9ba7-ec978b95277b" width="500">
 <img src="https://github.com/alissone/windows-server/assets/6274136/721ad60e-4ee1-48b6-995f-59abf825ad9d" width="500">
 
+</details>
+
 ## Configurando Domain Controller
+
+<details>
+  <summary>Clique para expandir</summary>
 
 Clique em "Promote this server to a domain controller" e clique em "Next".
 
@@ -111,7 +124,12 @@ Vamos verificar a lista de computadores disponiveis no AD DS
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/d769b2cb-0138-4360-9892-be7b572454c8" width="500"> <img src="https://github.com/alissone/windows-server/assets/6274136/434e6c6a-5cac-4e95-aa4d-0bbf0cd53623" width="500">
 
+</details>
+
 ## Configurando DNS
+
+<details>
+  <summary>Clique para expandir</summary>
 
 No Server Manager, clique em Tools > DNS
 
@@ -172,7 +190,14 @@ Preencha os dados de cada usuario conforme desejado, incluindo Nome, Login e Sen
 
 </details>
 
+
+</details>
+
+
 ## Criando politicas de grupo para cada setor
+
+<details>
+  <summary>Clique para expandir</summary>
 
 No Server Manager, clique em "Tools" > "Group Policy Management"
 
@@ -192,7 +217,16 @@ Agora sera possivel editar qualquer propriedade desse grupo clicando com o botao
 <img src="https://github.com/alissone/windows-server/assets/6274136/88a8b60e-43ec-4926-b37f-6b992b8130b2" width="500">
 <img src="https://github.com/alissone/windows-server/assets/6274136/43157df8-818a-4988-9f76-63c87739dbcb" width="500">
 
+</details>
+
 ## O que posso fazer agora?
+
+<details>
+  <summary>Clique para expandir</summary>
+
+_
+
+
 Atraves do Group Policy Management Editor, se torna possivel definir uma vasta gama de customizacoes para os perfis de usuários , por usuários ou por grupos, como por exemplo:
 
 * **Atribuir permissões a recursos**: Você pode controlar o acesso dos usuários a pastas, arquivos e outros recursos de rede. Você pode conceder ou negar permissões, como leitura, gravação, modificação ou exclusão, a usuários ou grupos específicos.
@@ -209,8 +243,10 @@ Atraves do Group Policy Management Editor, se torna possivel definir uma vasta g
 
 * **Configurar políticas de auditoria**: Você pode definir políticas de auditoria para monitorar atividades de usuário, como logons bem-sucedidos ou malsucedidos, acesso a objetos ou alterações de política. Isso ajuda a manter um registro de atividades confidenciais ou suspeitas.
 
-*** Gerenciar instalações de software**: Você pode usar políticas de grupo para implantar e gerenciar instalações de software em computadores de usuário. Você pode especificar aplicativos que devem ser instalados automaticamente ou disponibilizados para instalação sob demanda.
+* **Gerenciar instalações de software**: Você pode usar políticas de grupo para implantar e gerenciar instalações de software em computadores de usuário. Você pode especificar aplicativos que devem ser instalados automaticamente ou disponibilizados para instalação sob demanda.
 
 * **Configurar restrições de dispositivo**: Você pode controlar o uso de dispositivos externos, como unidades USB, impressoras ou dispositivos Bluetooth. Você pode permitir ou negar o acesso a esses dispositivos ou até mesmo restringir o uso com base no tipo de dispositivo ou ID exclusiva.
 
 * **Personalizar o menu Iniciar e a barra de tarefas**: Você pode personalizar a aparência e o comportamento do menu Iniciar e da barra de tarefas para os usuários, incluindo quais atalhos são exibidos, quais programas são fixados e como os itens são organizados.
+
+</details>
