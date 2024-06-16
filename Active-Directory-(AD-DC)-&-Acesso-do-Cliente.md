@@ -166,3 +166,19 @@ Preencha os dados de cada usuario conforme desejado, incluindo Nome, Login e Sen
 <img src="https://github.com/alissone/windows-server/assets/6274136/158a58de-7e1b-4342-9a98-0c6dde22f958" width="500">
 
 </details>
+
+## Criando politicas de grupo para cada setor
+
+No Server Manager, clique em "Tools" > "Group Policy Management"
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/1b54a972-e0f7-427a-9361-0e9f0849a3c3" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/f1859bdc-d9c1-495a-b8d5-688cf05d7e94" width="500">
+
+Pode expandir a arvore na esquerda ate o setor desejado, clicar com o botao direito e selecionar "Create a GPO in this domain, and Link it here..."
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/be163023-ed4f-48b9-b5a3-6284616d3324" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/b1678dad-24aa-4a67-ad23-aa05713c071a" width="500">
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/8f9fb337-a97a-49ba-ad4e-c6461dbf940e" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/a8205dc2-e797-4c28-9332-d43bf0ba3242" width="500">
+
