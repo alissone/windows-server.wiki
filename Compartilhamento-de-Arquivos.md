@@ -113,7 +113,9 @@ Clique em "Next" e aplique cotas se desejar
 <img src="https://github.com/alissone/windows-server/assets/6274136/6a7635c9-00e6-4b4d-a035-1c3c054c7918" width="500">
 <img src="https://github.com/alissone/windows-server/assets/6274136/5e75d9e1-6940-4b63-bcbf-a902f30ea3df" width="500">
 
-Conclua o fluxo e repita o mesmo processo para o grupo de TI (removendo a permissao de usuarios)
+Conclua o fluxo e repita o mesmo processo para o grupo de TI (removendo a permissao de usuarios). A pasta ficara disponivel atraves do IP do servidor:
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/703d4d53-2387-4c0d-a396-367906d1efd4" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/75923e73-0875-46ba-9276-2aa35a7beeb5" width="500">
+
 
