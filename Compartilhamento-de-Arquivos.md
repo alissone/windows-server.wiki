@@ -24,5 +24,15 @@ Marque as opcoes "File Server" e "File Server Resource Manager"
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/020091e7-2ec1-4f75-b114-d96bd5201222" width="500">
 
+Clique em "Add Features"
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/9329c86d-1ab6-4c47-818f-8d1d543f4cee" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/db2f4755-4ecf-4471-914d-c8188c131848" width="500">
+
+E depois em "Install"
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/6b3f788a-d334-4e84-8ef3-41e2698466f0" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/4ddbb9f1-c055-4523-ba3c-6b294bc2353e" width="500">
+
 
 </details>
