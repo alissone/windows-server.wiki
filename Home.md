@@ -79,20 +79,20 @@ O Active Directory Domain Services (AD DS) é um componente fundamental do Windo
 
 O recurso Acesso ao Cliente no Windows Server 2016 fornece uma gama de funcionalidades projetadas para melhorar a experiência do usuário final e facilitar o acesso seguro aos recursos da rede, como por exemplo:
 
-Serviços de Área de Trabalho Remota (RDS)
+* Serviços de Área de Trabalho Remota (RDS)
 
-Gateway de Área de Trabalho Remota
+* Gateway de Área de Trabalho Remota
 
-DirectAccess
+* DirectAccess
 
-VPN Always On
+* VPN Always On
 
-Web Application Proxy
+* Web Application Proxy
 
-Integração do Azure Active Directory
+* Integração do Azure Active Directory
 
-Suporte a dispositivos móveis
+* Suporte a dispositivos móveis
 
-Experiência de usuário aprimorada
+* Experiência de usuário aprimorada
 
 </div>
