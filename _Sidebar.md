@@ -16,16 +16,33 @@ Curso de **Ciência da Computação**
 </a>
 <br>
 
-![](https://github.com/alissone/windows-server/blob/main/icons/users-group.svg)
-
-
-[IIS (web) & FTP](https://github.com/alissone/windows-server/wiki/IIS-(web)-&-FTP)
 
 
 ![](https://github.com/alissone/windows-server/blob/main/icons/folder.svg)
 
 
 ### [Compartilhamento de Arquivos](https://github.com/alissone/windows-server/wiki/Compartilhamento-de-Arquivos)
+
+![](https://github.com/alissone/windows-server/blob/main/icons/printer.svg)
+
+
+### [Impressoras](https://github.com/alissone/windows-server/wiki/Impressoras)
+
+![](https://github.com/alissone/windows-server/blob/main/icons/dhcp.svg)
+
+
+### [DHCP](https://github.com/alissone/windows-server/wiki/DHCP)
+
+
+![](https://github.com/alissone/windows-server/blob/main/icons/user-settings.svg)
+
+
+### [Active Directory (AD DC) & Acesso do Cliente](https://github.com/alissone/windows-server/wiki/Active-Directory-(AD-DC)-&-Acesso-do-Cliente)
+
+![](https://github.com/alissone/windows-server/blob/main/icons/users-group.svg)
+
+
+### [IIS (web) & FTP](https://github.com/alissone/windows-server/wiki/IIS-(web)-&-FTP)
 
 
 </div>
