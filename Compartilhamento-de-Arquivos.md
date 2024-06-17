@@ -18,8 +18,7 @@ Selecione "Role-based or feature-based installation" e clique em "Next"
 
 Escolha "SMB Share - Advanced"
 
-![VirtualBox_Windows Server 2016_16_06_2024_17_04_01](https://github.com/alissone/windows-server/assets/6274136/2dba5ebb-421c-406b-b4de-c43ee76cc091)
-
+<img src="https://github.com/alissone/windows-server/assets/6274136/2dba5ebb-421c-406b-b4de-c43ee76cc091" alt="VirtualBox_Windows Server 2016_16_06_2024_17_04_01" width="500">
 Selecione nosso server
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/fac8b9f8-de4a-460d-9ad4-dd8d880b1b09" width="500">
