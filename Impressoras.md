@@ -2,7 +2,7 @@
 
 A integração de impressoras no Windows Server 2016 fornece uma solução robusta e gerenciável para o gerenciamento de impressoras em rede em um ambiente. O servidor oferece uma interface de gerenciamento centralizada para todas as impressoras de rede. Os administradores podem adicionar, remover, configurar e monitorar impressoras.
 
-## Instalando o Print Management
+## Instalando Print Services
 
 <details>
   <summary>Clique para expandir</summary>
