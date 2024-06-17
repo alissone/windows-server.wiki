@@ -9,6 +9,8 @@ O DHCP (Dynamic Host Configuration Protocol) é um serviço de rede fornecido pe
 <details>
   <summary>Clique para expandir</summary>
 
+
+
 ![VirtualBox_Windows Server 2016_16_06_2024_23_19_02](https://github.com/alissone/windows-server/assets/6274136/27f3da63-6ea7-4614-b396-c6a279682f6d)
 
 ![VirtualBox_Windows Server 2016_16_06_2024_23_21_41](https://github.com/alissone/windows-server/assets/6274136/c18146a0-08dc-48cb-a48a-077f7e6750ce)
@@ -28,15 +30,27 @@ O DHCP (Dynamic Host Configuration Protocol) é um serviço de rede fornecido pe
 <details>
   <summary>Clique para expandir</summary>
 
+No Server Manager, clique em "Tools" > "DHCP"
+
 ![VirtualBox_Windows Server 2016_16_06_2024_23_42_09](https://github.com/alissone/windows-server/assets/6274136/d2f63d54-862d-45a5-9d2f-2c8298e605a9)
+
+Clique com o botao direito em IPv4 e selecione "New Scope..."
 
 ![VirtualBox_Windows Server 2016_16_06_2024_23_42_50](https://github.com/alissone/windows-server/assets/6274136/54593e01-9290-4fd4-845a-f8269a2966f3)
 
+Insira o nome do Scope e a faixa de IP
+
 ![VirtualBox_Windows Server 2016_16_06_2024_23_46_58](https://github.com/alissone/windows-server/assets/6274136/146cb466-0dec-45f9-97de-a29ac8b77652)
+
+
 
 ![VirtualBox_Windows Server 2016_16_06_2024_23_47_45](https://github.com/alissone/windows-server/assets/6274136/6b3a4f96-b98b-4d40-8bf2-6dc439a676c0)
 
 ![VirtualBox_Windows Server 2016_16_06_2024_23_49_37](https://github.com/alissone/windows-server/assets/6274136/944aa5eb-96f9-4bec-8d62-f5412328bde2)
+
+Configure Gateway e servidor de DNS
+
+
 
 ![VirtualBox_Windows Server 2016_16_06_2024_23_53_25](https://github.com/alissone/windows-server/assets/6274136/ff07757b-cc85-43e8-b5c8-7fc062794cdf)
 
@@ -44,7 +58,10 @@ O DHCP (Dynamic Host Configuration Protocol) é um serviço de rede fornecido pe
 
 ![VirtualBox_Windows Server 2016_16_06_2024_23_54_22](https://github.com/alissone/windows-server/assets/6274136/120a1568-23bb-49cf-82e5-0ee3ad137a25)
 
+
+
 ![VirtualBox_Windows Server 2016_16_06_2024_23_54_39](https://github.com/alissone/windows-server/assets/6274136/5f26fae5-df3a-44b6-95ce-a122114df87b)
+
 
 ![VirtualBox_Windows Server 2016_16_06_2024_23_54_43](https://github.com/alissone/windows-server/assets/6274136/818de1fe-305c-491f-860f-2c9b9b336eb7)
 
