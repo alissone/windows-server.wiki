@@ -1,5 +1,10 @@
 ### ![](https://github.com/alissone/windows-server/blob/main/icons/folder.svg) Compartilhamento de Arquivos
 
+O compartilhamento de arquivos no Windows Server 2016 é uma funcionalidade poderosa que permite que os administradores criem e gerenciem compartilhamentos de arquivos na rede. Ele fornece uma maneira conveniente e eficiente de armazenar, compartilhar e colaborar em arquivos entre usuários ou grupos em um ambiente corporativo ou de rede.
+
+> [!TIP]
+> Os administradores podem definir permissões detalhadas, controlando assim o acesso a arquivos e pastas em um nível granular. Isso garante que os dados confidenciais sejam protegidos, enquanto a colaboração e o compartilhamento eficientes de arquivos são incentivados.
+
 ## Instalando File Server
 
 
