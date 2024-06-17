@@ -9,6 +9,9 @@ AD DS (Active Directory Domain Services): O Active Directory Domain Services é 
 
 Acesso do Cliente: sao configurações e políticas que determinam como os dispositivos e usuários acessam os recursos da rede, incluindo conexões de rede, nomes de domínio e resolução de nomes.
 
+> [!TIP]
+> Com estas ferramentas pode se customizar a hierarquia de permissões de acordo com as regras de negócio da empresa
+
 ## Adicionando AD DC ao servidor
 
 <details>
