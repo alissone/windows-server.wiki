@@ -48,11 +48,22 @@ Sera possivel visualizar as impressoras disponiveis na tela a seguir
 
 <details>
   <summary>Clique para expandir</summary>
+
 Em "Print Servers" > "Printers", clique com o botao direito e selecione "Add Printer..."
 
 <img src="https://github.com/alissone/windows-server/assets/6274136/56df2052-4f6e-4b8e-89af-bc1593fae9c6" alt="VirtualBox_Windows Server 2016_16_06_2024_20_33_52" width="500">
 
+Escolha o tipo de conexao e os drivers a serem utilizados
 
+<img src="https://github.com/alissone/windows-server/assets/6274136/a39e691f-83d4-426c-8bb5-33939917baf3" alt="VirtualBox_Windows Server 2016_16_06_2024_20_35_57" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/f4969830-d804-410f-aeed-fdf941846956" alt="VirtualBox_Windows Server 2016_16_06_2024_20_36_16" width="500">
 
+<img src="https://github.com/alissone/windows-server/assets/6274136/11f717f0-5c80-4a17-8b34-2bbfec6754a8" alt="VirtualBox_Windows Server 2016_16_06_2024_20_36_29" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/c1b7a40f-e4e5-4e88-8635-d3db7df7e71c" alt="VirtualBox_Windows Server 2016_16_06_2024_20_36_52" width="500">
+
+Escolha o nome da impressora e conclua o assistente
+
+<img src="https://github.com/alissone/windows-server/assets/6274136/1921d6e9-2a29-4ff1-9aa9-7d4fe7fc3c30" alt="VirtualBox_Windows Server 2016_16_06_2024_20_37_03" width="500">
+<img src="https://github.com/alissone/windows-server/assets/6274136/b7a6fa60-b2f7-4b2a-ab22-5e0a279f92ca" alt="VirtualBox_Windows Server 2016_16_06_2024_20_37_11" width="500">
 
 </details>
